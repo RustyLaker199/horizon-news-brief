@@ -1,9 +1,7 @@
-{
-  "subscribers": [
-    {
-      "email": "ellenbchristiane49@gmail.com",
-      "name": "Rusty",
-      "active": true
-    }
-  ]
-}
+[
+  {
+    "email": "ellenbchristiane49@gmail.com",
+    "name": "Rusty",
+    "active": true
+  }
+]

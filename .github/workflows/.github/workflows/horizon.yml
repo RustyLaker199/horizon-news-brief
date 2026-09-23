@@ -5,7 +5,6 @@ on:
     # 北京时间08:00 → UTC 00:00
     - cron: '0 0 * * *'
     # 北京时间16:00 → UTC 08:00
-    - cron: '0 8 * * *'
   workflow_dispatch: # 网页上可以手动点按钮触发测试
 
 jobs:
@@ -14,6 +13,7 @@ jobs:
     env:
       LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
       LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+      LLM_MODEL: ${{ secrets.LLM_MODEL }}
       EMAIL_PASSWORD: ${{ secrets.EMAIL_PASSWORD }}
     steps:
       - name: Checkout code

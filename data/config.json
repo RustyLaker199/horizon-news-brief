@@ -24,7 +24,11 @@
         "topic_dedup": false
       },
       "finance-news": {
-        "threshold": 7.0,
+        "threshold": 5.0,
+        "topic_dedup": true
+      },
+      "world-politics": {
+        "threshold": 5.0,
         "topic_dedup": true
       }
     }
@@ -98,6 +102,36 @@
         "profile": "finance-news",
         "content_extractor": "trafilatura"
       },
+      {
+        "name": "BBC World News",
+        "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+        "enabled": true,
+        "category": "world-politics",
+        "profile": "auto"
+      },
+      {
+        "name": "The Guardian World",
+        "url": "https://www.theguardian.com/world/rss",
+        "enabled": true,
+        "category": "world-politics",
+        "profile": "auto"
+      },
+      {
+        "name": "Bloomberg Markets",
+        "url": "https://feeds.bloomberg.com/markets/news.rss",
+        "enabled": true,
+        "category": "finance",
+        "profile": "finance-news",
+        "content_extractor": "trafilatura"
+      },
+      {
+        "name": "BBC Business",
+        "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+        "enabled": true,
+        "category": "finance",
+        "profile": "finance-news",
+        "content_extractor": "trafilatura"
+      },   
       {
         "name": "NVIDIA CUDA Technical Blog",
         "url": "https://developer.nvidia.com/blog/tag/cuda/feed/",

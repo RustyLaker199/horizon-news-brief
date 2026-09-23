@@ -33,10 +33,13 @@
   },
   "email": {
     "enabled": true,
-    "smtp_host": "smtp.gmail.com",
+    "email_address": "ellenbchristiane49@gmail.com",
+    "smtp_server": "smtp.gmail.com",
     "smtp_port": 465,
     "smtp_ssl": true,
-    "from_address": "ellenbchristiane49@gmail.com",
+    "imap_server": "imap.gmail.com",
+    "imap_port": 993,
+    "imap_ssl": true,
     "from_name": "Horizon News Brief",
     "password_env": "EMAIL_PASSWORD"
   },

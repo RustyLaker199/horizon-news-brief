@@ -1,0 +1,30 @@
+{
+  "llm": {
+    "base_url": "${LLM_BASE_URL}",
+    "api_key_env": "LLM_API_KEY",
+    "model": "${LLM_MODEL}",
+    "score_threshold": 7,
+    "prompt": "你是财经资讯分析师。对每条新闻做精简摘要，英文新闻翻译中文要点；提炼核心事件、关键数据、市场影响、潜在风险；过滤体育娱乐无关内容，0~10打分，分数>=7保留。输出适合邮件阅读，附带原文链接。"
+  },
+  "email": {
+    "enabled": true,
+    "smtp_server": "smtp.gmail.com",
+    "smtp_port": 587,
+    "smtp_username": "ellenbchristiane49@gmail.com",
+    "email_address": "ellenbchristiane49@gmail.com",
+    "password_env": "EMAIL_PASSWORD",
+    "sender_name": "Horizon 每日中英财经简报",
+    "imap_enabled": false
+  },
+  "sources": [
+    {"type": "rss", "name": "路透财经 Reuters Finance", "url": "https://feeds.reuters.com/reuters/businessNews"},
+    {"type": "rss", "name": "CNBC", "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html"},
+    {"type": "rss", "name": "FT金融时报", "url": "https://www.ft.com/rss/home/us"},
+    {"type": "rss", "name": "财联社/财联社早报", "url": "https://www.cls.cn/rss"},
+    {"type": "rss", "name": "证券时报", "url": "https://www.stcn.com/rss/news.xml"}
+  ],
+  "extractors": {},
+  "webhook": {
+    "enabled": false
+  }
+}

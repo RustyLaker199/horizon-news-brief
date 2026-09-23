@@ -43,7 +43,6 @@
     "from_name": "Horizon News Brief",
     "password_env": "EMAIL_PASSWORD"
   },
-  "subscribers_file": "data/subscribers.json",
   "sources": {
     "github": [
       {

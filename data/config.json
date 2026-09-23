@@ -32,15 +32,13 @@
     "icon_style": "emoji"
   },
   "email": {
-    "enabled": false,
-    "smtp_server": "smtp.qq.com",
+    "enabled": true,
+    "smtp_host": "smtp.gmail.com",
     "smtp_port": 465,
-    "imap_server": "imap.qq.com",
-    "imap_port": 993,
-    "email_address": "xxx@qq.com",
-    "sender_name": "Horizon Daily",
-    "subscribe_keyword": "SUBSCRIBE",
-    "unsubscribe_keyword": "UNSUBSCRIBE"
+    "smtp_ssl": true,
+    "from_address": "ellenbchristiane49@gmail.com",
+    "from_name": "Horizon News Brief",
+    "password_env": "EMAIL_PASSWORD"
   },
   "sources": {
     "github": [

@@ -107,14 +107,16 @@
         "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
         "enabled": true,
         "category": "world-politics",
-        "profile": "auto"
+        "profile": "world-politics",
+        "content_extractor": "trafilatura"
       },
       {
         "name": "The Guardian World",
         "url": "https://www.theguardian.com/world/rss",
         "enabled": true,
         "category": "world-politics",
-        "profile": "auto"
+        "profile": "world-politics",
+        "content_extractor": "trafilatura"
       },
       {
         "name": "Bloomberg Markets",
@@ -248,8 +250,9 @@
     "max_items": null,
     "profile_order": [
       "tech-news",
-      "tech-blog",
-      "finance-news"
+      "world-politics",
+      "finance-news",
+      "tech-blog"
     ],
     "category_groups": {},
     "default_group": "other",

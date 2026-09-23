@@ -26,4 +26,7 @@ jobs:
       - name: Run Horizon
         env:
           DEEPSEEK_API_KEY: ${{secrets.DEEPSEEK_API_KEY}}
+          EMAIL_PASSWORD: ${{ secrets.EMAIL_PASSWORD }}
+          LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
+          LLM_MODEL: ${{ secrets.LLM_MODEL }}
         run: uv run horizon

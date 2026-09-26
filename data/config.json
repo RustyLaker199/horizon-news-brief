@@ -107,7 +107,7 @@
         "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
         "enabled": true,
         "category": "world-politics",
-        "profile": "world-politics",
+        "profile": "tech_news",
         "content_extractor": "trafilatura"
       },
       {
@@ -115,7 +115,7 @@
         "url": "https://www.theguardian.com/world/rss",
         "enabled": true,
         "category": "world-politics",
-        "profile": "world-politics",
+        "profile": "tech_news",
         "content_extractor": "trafilatura"
       },
       {
